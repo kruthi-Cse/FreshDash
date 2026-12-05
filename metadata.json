@@ -1,0 +1,6 @@
+{
+  "name": "FreshDash",
+  "description": "Fresh groceries. Smarter shopping. Better savings. An original AI-powered grocery delivery ecosystem with LocalPulse demand forecasting and DealZone smart offers.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
